@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHAK TECH</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo"> 
+        <img src="images/logo.png" alt="CHAK TECH" class="log">
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Engineering Excellence You Can Trust</h1>
+    <p>Specialists in crane repair and heavy equipment maintenance.</p>
+    <a href="#book" class="btn">Book Now</a>
+  </div>
+</section>
+
+<!-- SERVICES PREVIEW -->
+<section class="services-preview">
+  <h2>Our Services</h2>
+  <div class="service-cards">
+
+    <div class="card">
+      <img src="images/crane_rep.jpg" alt="Crane Repair">
+      <h3>Crane Repair</h3>
+    </div>
+
+    <div class="card">
+      <img src="images/equip_main.jpg" alt="Equipment Maintenance">
+      <h3>Equipment Maintenance</h3>
+    </div>
+
+    <div class="card">
+      <img src="images/diagnosing.jpg" alt="Diagnostics">
+      <h3>Diagnostics & Inspection</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- BOOK FORM -->
+<section id="book" class="book">
+  <h2>Book a Service</h2>
+
+  <form id="whatsapp-form">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="text" id="location" placeholder="Location" required>
+    <textarea id="problem" placeholder="Describe the problem..." required></textarea>
+    <button type="submit">BOOK NOW</button>
+  </form>
+</section>
+
+<footer>
+  <p>Email: chaktech@gmail.com</p>
+  <p>Phone: +234 816 9696 9208</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
